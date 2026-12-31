@@ -1,0 +1,44 @@
+.elementor-240789 .elementor-element.elementor-element-d1d1875{--display:flex;--flex-direction:row;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--padding-top:080px;--padding-bottom:80px;--padding-left:0px;--padding-right:0px;}.elementor-240789 .elementor-element.elementor-element-1e57185{--display:flex;--justify-content:center;--gap:15px 15px;--row-gap:15px;--column-gap:15px;}.elementor-240789 .elementor-element.elementor-element-871ea2e .elementor-heading-title{font-family:var( --e-global-typography-12e1fbb-font-family ), Sans-serif;font-size:var( --e-global-typography-12e1fbb-font-size );font-weight:var( --e-global-typography-12e1fbb-font-weight );line-height:var( --e-global-typography-12e1fbb-line-height );}.elementor-240789 .elementor-element.elementor-element-046ba80{width:var( --container-widget-width, 85% );max-width:85%;--container-widget-width:85%;--container-widget-flex-grow:0;}.elementor-240789 .elementor-element.elementor-element-046ba80 .elementor-heading-title{font-family:var( --e-global-typography-secondary-font-family ), Sans-serif;font-size:var( --e-global-typography-secondary-font-size );font-weight:var( --e-global-typography-secondary-font-weight );line-height:var( --e-global-typography-secondary-line-height );}.elementor-240789 .elementor-element.elementor-element-46f7238{--display:flex;--align-items:center;--container-widget-width:calc( ( 1 - var( --container-widget-flex-grow ) ) * 100% );border-style:solid;--border-style:solid;border-width:1px 1px 1px 1px;--border-top-width:1px;--border-right-width:1px;--border-bottom-width:1px;--border-left-width:1px;border-color:var( --e-global-color-19ef808 );--border-color:var( --e-global-color-19ef808 );--border-radius:25px 25px 25px 25px;--padding-top:020px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}.elementor-240789 .elementor-element.elementor-element-46f7238:not(.elementor-motion-effects-element-type-background), .elementor-240789 .elementor-element.elementor-element-46f7238 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:var( --e-global-color-b5a46f6 );}.elementor-240789 .elementor-element.elementor-element-aae33ba{font-family:"Poppins", Sans-serif;font-size:clamp(0.75rem, 0.6842rem + 0.2632vw, 1rem);font-weight:400;line-height:clamp(1.25rem, 1.2829rem + -0.1316vw, 1.125rem);color:var( --e-global-color-90bfc93 );}.elementor-240789 .elementor-element.elementor-element-aae33ba p{margin-block-end:0px;}.elementor-240789 .elementor-element.elementor-element-a51b1e9 .chamber-member-swiper .swiper-slide img{height:80px;}.elementor-240789 .elementor-element.elementor-element-a51b1e9 .chamber-member-swiper .swiper-button-prev,
+					 .elementor-240789 .elementor-element.elementor-element-a51b1e9 .chamber-member-swiper .swiper-button-next{color:#111111;}.elementor-240789 .elementor-element.elementor-element-68291b5{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;}:root{--page-title-display:none;}@media(max-width:1366px){.elementor-240789 .elementor-element.elementor-element-871ea2e .elementor-heading-title{font-size:var( --e-global-typography-12e1fbb-font-size );line-height:var( --e-global-typography-12e1fbb-line-height );}.elementor-240789 .elementor-element.elementor-element-046ba80 .elementor-heading-title{font-size:var( --e-global-typography-secondary-font-size );line-height:var( --e-global-typography-secondary-line-height );}}@media(max-width:1024px){.elementor-240789 .elementor-element.elementor-element-871ea2e .elementor-heading-title{font-size:var( --e-global-typography-12e1fbb-font-size );line-height:var( --e-global-typography-12e1fbb-line-height );}.elementor-240789 .elementor-element.elementor-element-046ba80 .elementor-heading-title{font-size:var( --e-global-typography-secondary-font-size );line-height:var( --e-global-typography-secondary-line-height );}.elementor-240789 .elementor-element.elementor-element-a51b1e9 .chamber-member-swiper .swiper-slide img{height:60px;}}@media(max-width:767px){.elementor-240789 .elementor-element.elementor-element-d1d1875{--gap:20px 20px;--row-gap:20px;--column-gap:20px;--padding-top:10vw;--padding-bottom:10vw;--padding-left:0vw;--padding-right:0vw;}.elementor-240789 .elementor-element.elementor-element-871ea2e .elementor-heading-title{font-size:var( --e-global-typography-12e1fbb-font-size );line-height:var( --e-global-typography-12e1fbb-line-height );}.elementor-240789 .elementor-element.elementor-element-046ba80 .elementor-heading-title{font-size:var( --e-global-typography-secondary-font-size );line-height:var( --e-global-typography-secondary-line-height );}.elementor-240789 .elementor-element.elementor-element-a51b1e9 .chamber-member-swiper .swiper-slide img{height:48px;}}/* Start custom CSS for chamber_member_swiper, class: .elementor-element-a51b1e9 *//* Carousel height */
+.elementor-240789 .elementor-element.elementor-element-a51b1e9 .swiper,
+.elementor-240789 .elementor-element.elementor-element-a51b1e9 .swiper-wrapper,
+.elementor-240789 .elementor-element.elementor-element-a51b1e9 .swiper-slide {
+  height: 300px !important;
+}
+
+/* Center the content of each slide */
+.elementor-240789 .elementor-element.elementor-element-a51b1e9 .swiper-slide {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Make wrapper layers inside the slide follow the height */
+.elementor-240789 .elementor-element.elementor-element-a51b1e9 .swiper-slide > *,
+.elementor-240789 .elementor-element.elementor-element-a51b1e9 .swiper-slide a,
+.elementor-240789 .elementor-element.elementor-element-a51b1e9 .swiper-slide .e-con,
+.elementor-240789 .elementor-element.elementor-element-a51b1e9 .swiper-slide .elementor-widget,
+.elementor-240789 .elementor-element.elementor-element-a51b1e9 .swiper-slide .elementor-widget-container {
+  height: 100% !important;
+  max-height: 100% !important;
+  min-height: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Scale logo to fit without distortion */
+.elementor-240789 .elementor-element.elementor-element-a51b1e9 .swiper-slide img {
+  height: 80% !important;
+  width: 80% !important;
+  max-height: 300px !important;
+  object-fit: contain !important;
+}
+
+/* Keep the arrows vertically centered */
+.elementor-240789 .elementor-element.elementor-element-a51b1e9 .swiper-button-prev,
+.elementor-240789 .elementor-element.elementor-element-a51b1e9 .swiper-button-next {
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  margin-top: 0 !important;
+}/* End custom CSS */

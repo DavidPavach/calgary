@@ -1,0 +1,25 @@
+/**
+ * Calgary Chamber Brand Colors
+ *
+ * Centralized CSS custom properties for consistent branding across all blocks.
+ *
+ * @package Calgary_Chamber
+ */
+
+:root {
+	/* Brand Colors */
+	--chamber-tertiary: #AAD2ED;    /* Eggshell blue */
+	--chamber-primary: #041E42;     /* Navy blue */
+	--chamber-secondary: #3392D2;   /* Hover background blue */
+	--chamber-button: #2A3037;      /* Dark blue */
+	--chamber-text: #0D1319;        /* Text color */
+
+	/* Links */
+	--chamber-link: #3392D2;        /* Body copy link blue */
+
+	/* Utility Colors */
+	--chamber-white: #FFFFFF;
+	--chamber-gray-light: #F5F5F5;
+	--chamber-gray: #E8E8E8;
+	--chamber-gray-dark: #666666;
+}

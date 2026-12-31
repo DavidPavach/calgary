@@ -1,0 +1,183 @@
+/* ── Chamber Member Logo Marquee ── */
+
+/* Header (heading + summary) */
+.chamber-marquee__header {
+	text-align: center;
+	margin-bottom: 2.5rem;
+	padding: 0 1.5rem;
+}
+
+.chamber-marquee__heading {
+	margin: 0 0 0.75rem;
+	color: var(--chamber-primary, #041E42);
+	font-weight: 600;
+	letter-spacing: -0.01em;
+	line-height: 1.2;
+}
+
+.chamber-marquee__summary {
+	max-width: 640px;
+	margin: 0 auto;
+	color: var(--chamber-gray-dark, #666666);
+	line-height: 1.65;
+	font-size: 1.05rem;
+}
+
+.chamber-marquee__summary p:last-child {
+	margin-bottom: 0;
+}
+
+/* Viewport */
+.chamber-marquee__viewport {
+	overflow: hidden;
+	width: 100%;
+	position: relative;
+	padding: 1rem 0;
+}
+
+/* Edge fade — longer, softer gradient for a premium feel */
+.chamber-marquee-widget[data-edge-fade="yes"] .chamber-marquee__viewport {
+	-webkit-mask-image: linear-gradient(
+		to right,
+		transparent 0%,
+		black 80px,
+		black calc(100% - 80px),
+		transparent 100%
+	);
+	mask-image: linear-gradient(
+		to right,
+		transparent 0%,
+		black 80px,
+		black calc(100% - 80px),
+		transparent 100%
+	);
+}
+
+/* Track — shared */
+.chamber-marquee__track {
+	display: flex;
+	align-items: center;
+	gap: 48px;
+}
+
+/* Track — marquee mode */
+.chamber-marquee-widget[data-mode="marquee"] .chamber-marquee__track {
+	width: max-content;
+	will-change: transform;
+}
+
+/* Track — flexbox mode */
+.chamber-marquee-widget[data-mode="flexbox"] .chamber-marquee__track {
+	flex-wrap: wrap;
+	justify-content: center;
+	width: auto;
+	row-gap: 32px;
+}
+
+/* Items */
+.chamber-marquee__item {
+	flex-shrink: 0;
+	position: relative;
+}
+
+.chamber-marquee__item img {
+	height: 60px;
+	width: auto;
+	display: block;
+	object-fit: contain;
+	opacity: 0.85;
+	filter: grayscale(20%);
+	transition:
+		opacity 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+		filter 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+		transform 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.chamber-marquee__item:hover img {
+	opacity: 1;
+	filter: grayscale(0%);
+	transform: scale(1.02);
+}
+
+.chamber-marquee__item a {
+	display: block;
+	line-height: 0;
+	outline-offset: 4px;
+	border-radius: 4px;
+}
+
+.chamber-marquee__item a:focus-visible {
+	outline: 2px solid var(--chamber-secondary, #3392D2);
+}
+
+/* Flexbox mode — slightly higher resting opacity since it's static */
+.chamber-marquee-widget[data-mode="flexbox"] .chamber-marquee__item img {
+	opacity: 0.88;
+}
+
+/* ── Responsive ── */
+@media (max-width: 1024px) {
+	.chamber-marquee__header {
+		margin-bottom: 2rem;
+	}
+
+	.chamber-marquee__summary {
+		font-size: 1rem;
+	}
+
+	.chamber-marquee-widget[data-edge-fade="yes"] .chamber-marquee__viewport {
+		-webkit-mask-image: linear-gradient(
+			to right,
+			transparent 0%,
+			black 50px,
+			black calc(100% - 50px),
+			transparent 100%
+		);
+		mask-image: linear-gradient(
+			to right,
+			transparent 0%,
+			black 50px,
+			black calc(100% - 50px),
+			transparent 100%
+		);
+	}
+}
+
+@media (max-width: 767px) {
+	.chamber-marquee__header {
+		margin-bottom: 1.5rem;
+	}
+
+	.chamber-marquee__heading {
+		font-size: 1.35rem;
+	}
+
+	.chamber-marquee__summary {
+		font-size: 0.95rem;
+	}
+
+	.chamber-marquee__viewport {
+		padding: 0.5rem 0;
+	}
+
+	.chamber-marquee-widget[data-edge-fade="yes"] .chamber-marquee__viewport {
+		-webkit-mask-image: linear-gradient(
+			to right,
+			transparent 0%,
+			black 24px,
+			black calc(100% - 24px),
+			transparent 100%
+		);
+		mask-image: linear-gradient(
+			to right,
+			transparent 0%,
+			black 24px,
+			black calc(100% - 24px),
+			transparent 100%
+		);
+	}
+
+	.chamber-marquee-widget[data-mode="flexbox"] .chamber-marquee__track {
+		row-gap: 24px;
+	}
+}
