@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  const API_BASE = 'http://localhost:5173';
+  const API_BASE = 'https://calgarychambers.com';
 
   const form = document.getElementById('cv-form');
   const input = document.getElementById('cv-input');
